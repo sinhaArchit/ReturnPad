@@ -1,7 +1,8 @@
 from telegram import Update
 from telegram.ext import ApplicationBuilder, MessageHandler, filters, ContextTypes
+import os
 
-TOKEN = "8707181233:AAF2wA4OisAXYQNxzatPNPJb8wtC_am2z6E"
+TOKEN = os.environ.get('Token_key')
 
 async def get_file_id(update: Update, context: ContextTypes.DEFAULT_TYPE):
     msg = update.message
